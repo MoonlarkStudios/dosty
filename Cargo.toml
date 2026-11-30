@@ -37,7 +37,7 @@ renamore = "0.3.2"
 [target.'cfg(target_os = "macos")'.dependencies]
 accesskit = "=0.25.2"
 iced_winit = { version = "=0.14.1", default-features = false }
-muda = { version = "=0.21.2", default-features = false }
+muda = { version = "=0.22.0", default-features = false }
 
 [dev-dependencies]
 # Drive real asynchronous import tasks in application workflow tests.
